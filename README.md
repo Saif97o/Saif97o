@@ -1,14 +1,76 @@
-<a href="https://saif97o.github.io/Saif-Studio-Hub/"><img src="./studio/cover.svg" width="100%" alt="Saif Salah · سيف صلاح — Graphic designer and web developer. Open Saif Studio."></a>
+<!-- ===================== HERO ===================== -->
 
-<p dir="rtl">أنا <strong>سيف صلاح</strong>، مصمم جرافيك ومطوّر ويب من العراق. «كم ملصقًا تسع هذه الورقة؟» هذا أحد الأسئلة التي تتكرر في عملي بالمطبعة. صممت حاسبة تقارن طرق التوزيع قبل القصّ، وبنفس الفكرة طوّرت أدوات لبقية مراحل تجهيز الطلب.</p>
+<p align="center">
+  <img src="./github_uv_printer_LARGE.gif" width="100%" alt="Saif Salah - UV Pixel Printer Animation">
+</p>
 
-I design visual identities, packaging and printed materials in Iraq. I also build bilingual web tools for tasks I repeat at the print shop, from fitting stickers on a sheet to numbering a print run.
+<h1 align="center">Hi, I'm Saif Salah 👋</h1>
+
+<p align="center">
+  <strong>Graphic Designer · Print Production · Visual Communication</strong>
+</p>
+
+<p align="center">
+  I transform ideas into professional visual experiences — from concept and design
+  to print-ready production and final execution.
+</p>
+
+<br>
+
+<br>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header">
+</p>
+
+<!-- ===================== ABOUT ===================== -->
+
+## About Me
+
+I'm a Graphic Designer with a strong interest in visual communication, branding,
+advertising design, print production, and digital creativity.
+
+My work combines **creative design with practical production knowledge**, allowing
+me to take projects from the initial concept through design, preparation, printing,
+and final production.
+
+I particularly enjoy working on:
+
+- 🎨 Brand Identity & Visual Systems
+- 🖨️ Print & Production Design
+- 📢 Advertising & Promotional Materials
+- 📚 Book & Educational Material Design
+- 💻 Digital Content & Creative Projects
+- 📦 Packaging & Product Presentation
+- ✨ Mockups & Commercial Visuals
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header">
+</p>
+
+## What I Do
+
+| Area | Focus |
+|---|---|
+| 🎨 Graphic Design | Posters, brochures, banners, roll-ups & promotional materials |
+| 🏷️ Branding | Logos, business cards, stationery & visual identities |
+| 🖨️ Print Production | Prepress, print preparation & production coordination |
+| 📚 Editorial Design | Books, booklets, educational materials & covers |
+| 📢 Advertising | Social media creatives, campaigns & promotional graphics |
+| 💻 Digital Design | Web visuals, portfolios & digital presentations |
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header">
+</p>
+
+
+<!-- ===================== PROJECTS ===================== -->
+
+## Selected projects · مشاريع مختارة
 
 <p align="center">
   <a href="https://saif97o.github.io/Saif-Studio-Hub/"><strong>افتح استوديو سيف</strong> · <strong>Open Saif Studio ↗</strong></a>
 </p>
-
-## Selected projects · مشاريع مختارة
 
 <p align="center">
   <a href="https://saif97o.github.io/PrintLayout-Pro/"><img src="./studio/layout.svg" width="374" alt="PrintLayout Pro — Arrange and number artwork on a sheet · توزيع التصاميم وترقيمها"></a>
@@ -32,26 +94,108 @@ I design visual identities, packaging and printed materials in Iraq. I also buil
 
 </details>
 
-## Studio practice · داخل الاستوديو
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header">
+</p>
 
-**Design · التصميم** · I draw logos in Illustrator, edit images in Photoshop and lay out books and covers in InDesign.
+<!-- ===================== CORE TECHNICAL SKILLS ===================== -->
 
-**Print & finishing · الطباعة والتشطيب** · I check dimensions and margins before printing, then prepare cut paths for stickers, packaging and signs.
+<h2>💡 Core Technical Skills</h2>
 
-**Web · تطوير الويب** · I build interfaces in Arabic and English, with right-to-left layouts and print previews that help catch mistakes before they reach paper.
-
-<details>
-<summary><strong>Tools I use · البرامج والتقنيات</strong></summary>
-
-- **Design & prepress** — Illustrator, Photoshop, InDesign, Acrobat, CorelDRAW, Canva
-- **Cutting & CNC** — Silhouette Studio, SignMaster, Aspire
-- **Web development** — HTML, CSS, JavaScript, TypeScript, React, Vite, GitHub Pages
-- **Production planning** — Excel, Word, PowerPoint
-
-</details>
-
----
+<h3>🎨 Adobe Creative Cloud</h3>
 
 <p align="center">
-  <a href="https://saif97o.github.io/Saif-Studio-Hub/"><strong>Saif Studio</strong></a> &nbsp; · &nbsp; <a href="https://github.com/Saif97o?tab=repositories">All repositories · كل المستودعات</a>
+
+<a href="https://www.adobe.com/products/photoshop.html">
+<img src="https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white" height="32">
+</a>
+
+<a href="https://www.adobe.com/products/illustrator.html">
+<img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" height="32">
+</a>
+
+<a href="https://www.adobe.com/products/indesign.html">
+<img src="https://img.shields.io/badge/Adobe%20InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white" height="32">
+</a>
+
+<a href="https://www.adobe.com/acrobat.html">
+<img src="https://img.shields.io/badge/Adobe%20Acrobat-EC1C24?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" height="32">
+</a>
+
 </p>
+
+<p align="center">
+  <em>Photo Editing · Compositing · Vector Design · Branding · Editorial Design · PDF & Print Workflows</em>
+</p>
+
+
+<h3>🏢 Microsoft Office</h3>
+
+<p align="center">
+
+<a href="https://www.microsoft.com/microsoft-365/word">
+<img src="https://img.shields.io/badge/Microsoft%20Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white" height="32">
+</a>
+
+<a href="https://www.microsoft.com/microsoft-365/excel">
+<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" height="32">
+</a>
+
+<a href="https://www.microsoft.com/microsoft-365/powerpoint">
+<img src="https://img.shields.io/badge/Microsoft%20PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" height="32">
+</a>
+
+</p>
+
+<p align="center">
+  <em>Professional Documents · Data & Production Management · Presentations</em>
+</p>
+
+
+<h3>✨ Design & Production</h3>
+
+<p align="center">
+
+<a href="https://www.canva.com/">
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" height="32">
+</a>
+
+<a href="https://www.coreldraw.com/">
+<img src="https://img.shields.io/badge/CorelDRAW-00A651?style=for-the-badge&logo=coreldraw&logoColor=white" height="32">
+</a>
+
+<img src="https://img.shields.io/badge/Silhouette%20Studio-111111?style=for-the-badge&logoColor=white" height="32">
+
+<img src="https://img.shields.io/badge/Aspire%20CNC-7A3E9D?style=for-the-badge&logoColor=white" height="32">
+
+<img src="https://img.shields.io/badge/SignMaster-333333?style=for-the-badge&logoColor=white" height="32">
+
+</p>
+
+<p align="center">
+  <em>Digital Design · Vector Artwork · Cutting · Sign Production · CNC Workflows</em>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header">
+</p>
+
+<p align="center">
+  <img src="./assets/cmyk-animated-line.gif" width="100%" alt="CMYK Animated Line">
+</p>
+
+## Creative Workflow
+
+```text
+IDEA
+  ↓
+CONCEPT
+  ↓
+DESIGN
+  ↓
+PREPRESS
+  ↓
+PRINT
+  ↓
+FINAL PRODUCT
+```
